@@ -1,3 +1,9 @@
+# Elara Secundaria 1.0.61
+
+- Registra altas y bajas de alumnos con fecha, conservando su expediente e historial.
+- Agrega en Evaluacion trimestral un concentrado mensual de altas, bajas y matricula al cierre, separado por hombres, mujeres y sin dato.
+- Conserva las activaciones de las aplicaciones con claves HMAC existentes.
+
 # Elara Secundaria 1.0.60
 
 - Corrige la impresión de ExamScan para que las hojas del examen no queden ocultas al guardar el PDF desde Captura QR.
@@ -105,3 +111,4 @@
 Windows y macOS: actualiza desde Elara o instala sobre la version anterior. Android: requiere un APK firmado con la llave original para actualizar sin perder los datos.
 
 # Elara Secundaria 1.0.38
+

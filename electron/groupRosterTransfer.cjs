@@ -18,7 +18,7 @@ function registerGroupRosterTransfer({ db, ipcMain, dialog, BrowserWindow }) {
     if (!Number.isSafeInteger(groupId) || groupId < 1) throw new Error('Selecciona un grupo válido.');
     const [group] = await all(db, 'SELECT id, grado, seccion, ciclo_escolar, escuela FROM grupos_maestro WHERE id = ?', [groupId]);
     if (!group) throw new Error('No se encontró el grupo seleccionado.');
-    const students = await all(db, 'SELECT id, nombre FROM alumnos WHERE grupo_id = ? ORDER BY nombre COLLATE NOCASE, id', [groupId]);
+    const students = await all(db, 'SELECT id, nombre FROM alumnos WHERE grupo_id = ? AND fecha_baja IS NULL ORDER BY nombre COLLATE NOCASE, id', [groupId]);
     const profileColumns = (await columns(db, 'perfil_alumno')).filter(name => name !== 'alumno_id');
     const documentColumns = await columns(db, 'expediente_alumno');
     const entries = [];
